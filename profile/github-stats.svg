@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Mohd Kaif Ansari&#39;s GitHub Stats, Rank: B</title>
-        <desc id="descId">Total Commits  : 6361, Total PRs Merged: 511, Merged PRs Percentage: 84.88, PRs Created: 602, Issues Created: 45, Contributed to (last year): 2</desc>
+        <desc id="descId">Total Commits  : 6376, Total PRs Merged: 514, Merged PRs Percentage: 85.10, PRs Created: 604, Issues Created: 45, Contributed to (last year): 2</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 132.20280567431286;
+        stroke-dashoffset: 132.19712661927696;
       }
     }
   
@@ -184,7 +184,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs_merged"
-      >511</text>
+      >514</text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
@@ -199,7 +199,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs_merged_percentage"
-      >84.88 %</text>
+      >85.10 %</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)"><a href="https://github.com/search?q=author%3Atechykaif&amp;type=pullrequests">
@@ -214,7 +214,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs_authored"
-      >602</text></a>
+      >604</text></a>
     </g>
   </g><g transform="translate(0, 100)">
     <g class="stagger" style="animation-delay: 1050ms" transform="translate(25, 0)"><a href="https://github.com/search?q=author%3Atechykaif&amp;type=issues">
