@@ -70,7 +70,7 @@ IngRyn combines **Google ML Kit OCR** with the **Gemini API** to extract and ana
 
 AutoBrief automatically collects news, processes content with LLMs, and produces SEO-ready articles through an automated publishing workflow.
 
-The engineering focus includes **RSS ingestion, resilient AI workflows, API key rotation, retries, failover, server-side rendering, caching, SEO, and GitHub Actions automation.**
+The engineering focus includes **RSS ingestion, resilient AI workflows, model fallback, retries, output validation, static generation, caching, SEO, and GitHub Actions automation.**
 
 <p align="center">
   <img src="./assets/animated/autobrief-flow.svg" width="900" alt="Animated AutoBrief publishing pipeline" />
@@ -83,6 +83,43 @@ The engineering focus includes **RSS ingestion, resilient AI workflows, API key 
 <p align="center">
   <a href="https://github.com/techykaif/AutoBrief"><b>→ Repository</b></a>&nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="https://autobrief.blog"><b>→ Live Application</b></a>
+</p>
+
+---
+
+## JobSight
+
+A job search tool that runs on your own computer. AI agents find and read job posts, plain code scores them, and a failed run can resume.
+
+**Built with** `Next.js` `SQLite` `Drizzle ORM` `Antigravity CLI`
+
+<p align="center">
+  <a href="https://github.com/techykaif/JobSight"><b>→ Repository</b></a>
+</p>
+
+---
+
+## File Organizer
+
+A Python command line tool, published on PyPI, that sorts files with preview and undo.
+
+**Built with** `Python` `pytest` `GitHub Actions`
+
+<p align="center">
+  <a href="https://github.com/techykaif/file-organizer"><b>→ Repository</b></a>&nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://pypi.org/project/kaif-file-organizer/"><b>→ PyPI</b></a>
+</p>
+
+---
+
+## Keanso
+
+An invoice follow-up tool for freelancers and small businesses.
+
+**Built with** `Next.js` `Firebase`
+
+<p align="center">
+  <a href="https://keanso.in"><b>→ Live Application</b></a>
 </p>
 
 ---
@@ -194,7 +231,7 @@ Contributed **merged upstream PR #15**. The maintainer confirmed the merge after
 
 ### MergeFi Frontend — Submitted contribution (not merged)
 
-Submitted [PR #294](https://github.com/MergeFi/frontend/pull/294), adding a loading fallback to the authentication callback's React Suspense boundary. As checked on 2026-10-25, the PR remains open and unmerged; GitHub shows no submitted reviews.
+Submitted [PR #294](https://github.com/MergeFi/frontend/pull/294), adding a loading fallback to the authentication callback's React Suspense boundary. The PR was closed on 2026-12-03 without being merged.
 
 ---
 
